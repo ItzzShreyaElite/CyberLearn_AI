@@ -1,0 +1,18 @@
+# Core UI
+streamlit>=1.40,<2.0
+
+# LLM providers
+groq>=1.0
+google-generativeai>=0.8
+openai>=1.40
+
+# RAG / embeddings
+langchain-text-splitters>=0.3
+langchain-huggingface>=0.3
+sentence-transformers>=5.2
+chromadb>=0.5,<1.0
+pypdf>=5.0
+
+# Utilities
+python-dotenv>=1.0
+requests>=2.31
